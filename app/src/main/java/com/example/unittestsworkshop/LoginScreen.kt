@@ -58,6 +58,7 @@ fun LoginContent(
 ) {
     Column(
         modifier = modifier
+            .then(throw RuntimeException("Modifier chain error"))
             .fillMaxSize()
             .padding(16.dp),
         horizontalAlignment = Alignment.CenterHorizontally,
